@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fake Review Detector</title>
+  <link rel="stylesheet" href="styles/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>Fake Review Detector</h1>
+      <p>Paste a review below to analyze whether it is likely fake, bot-written, or exaggerated.</p>
+    </header>
+
+    <main>
+      <section class="input-section">
+        <label for="review-input">Review / Comment</label>
+        <textarea id="review-input" rows="6" placeholder="Example: Amazing product! Best ever! Must buy!!!"></textarea>
+        <button id="analyze-btn">Analyze Review</button>
+        <p id="error-message" class="error-message" hidden></p>
+      </section>
+
+      <section class="output-section">
+        <div class="result-card">
+          <h2>Detection Result</h2>
+          <p class="result-label" id="result-label">Waiting for input...</p>
+          <p class="result-probability" id="result-probability"></p>
+        </div>
+
+        <div class="grid">
+          <div class="result-card">
+            <h3>Suspicious Words / Phrases</h3>
+            <div id="suspicious-words" class="chip-container empty">No suspicious phrases yet.</div>
+          </div>
+
+          <div class="result-card">
+            <h3>Writing Style Signals</h3>
+            <ul id="style-signals" class="style-list"></ul>
+          </div>
+        </div>
+
+        <div class="result-card">
+          <h3>Explanation</h3>
+          <p id="explanation-text">Run an analysis to see why the model thinks a review is fake or genuine.</p>
+        </div>
+
+        <div class="result-card">
+          <h3>Highlighted Review</h3>
+          <p id="highlighted-review" class="highlighted-review">Suspicious words will be highlighted here after analysis.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Powered by TF‑IDF + Logistic Regression. Upgrade to BERT/RoBERTa for higher accuracy.</p>
+    </footer>
+  </div>
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>

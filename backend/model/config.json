@@ -1,0 +1,7 @@
+{
+  "model_name": "logistic_regression_tfidf",
+  "version": "1.0.0",
+  "threshold": 0.5,
+  "trained_on": "ml/dataset/final_dataset.csv",
+  "description": "Baseline fake review detector using TF-IDF features and Logistic Regression. You can later replace this with a fine-tuned BERT/RoBERTa model."
+}

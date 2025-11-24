@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+.env.*
+*.sqlite3
+ml/dataset/*.csv
+ml/results/*.png
+ml/results/*.pdf
+backend/model/*.pkl
+backend/logs/*.log

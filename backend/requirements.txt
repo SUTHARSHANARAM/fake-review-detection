@@ -1,0 +1,14 @@
+flask
+flask-cors
+pandas
+numpy
+scikit-learn
+joblib
+nltk
+spacy
+transformers
+torch
+tensorflow
+matplotlib
+seaborn
+gunicorn
